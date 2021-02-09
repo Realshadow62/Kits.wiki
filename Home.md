@@ -3,7 +3,7 @@
 Kits is a module that provides a simple interface to give players tools, uniforms, etc.                                                            
 
 ## Example Usage
-The following code creates and gives a player a kit when a ClickDetector is clicked, and when the kit is used it'll print "Kit has been used up!",
+The following code creates and gives a player a kit when a ClickDetector is clicked, and when the kit is used up it'll print *"Kit has been used up!"*,
 
 ```Lua
 local Kits = require(path.to.module)
