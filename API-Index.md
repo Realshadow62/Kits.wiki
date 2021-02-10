@@ -4,10 +4,10 @@
 ## Functions
 Kit:give  
 Kit:attach  
-Kit:uniform  
+[Kit:uniform](https://github.com/Realshadow62/Kits/wiki/Kit-API#kit-kituniform-int-shirtid-int-pantsid)    
 Kit:equip  
 [Kit:limit](https://github.com/Realshadow62/Kits/wiki/Kit-API#kit-kitlimit-int-tickets)  
 [Kit:restrict](https://github.com/Realshadow62/Kits/wiki/Kit-API#kit-kitrestrict-team-team)    
 
 ## Events
-Kit.Exhausted
+[Kit.Exhausted](https://github.com/Realshadow62/Kits/wiki/Kit-API#rbxscriptsignal-exhausted-)
