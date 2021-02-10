@@ -1,5 +1,32 @@
 ## Properties
+### [*int*](https://developer.roblox.com/en-us/articles/Numbers) Tickets  
+The amount of times the kit may be claimed before it is used up. Everytime the kit is claimed, this value drops down by 1. You can increase/decrease this amount by writing to it
+
+### [*team*](https://developer.roblox.com/en-us/api-reference/class/Team) Team
+The team the player must be on to claim this kit. Changing this to *nil* will unrestrict the kit.
+
+### [*table*](https://developer.roblox.com/en-us/articles/Table) Uniform
+An array containing the shirt and pants' id that will be given to the player when the kit is claimed, where index 1 is the shirt id and index 2 is the pants id.
+
+
 
 ## Functions
-### **[*Kit*](https://github.com/Realshadow62/Kits/wiki/Kit-API) Kit:limit([*number*](https://developer.roblox.com/en-us/articles/Numbers) tickets)**
-Modifies a kit to have a limited number of uses. Adds the ***Ticket*** property and the ***Exhausted*** event
+The following functions can be used on a kit to modify it's behaviour. All of these functions return the kit that the function was called on.
+### **[*kit*](https://github.com/Realshadow62/Kits/wiki/Kit-API) Kit:limit ([*int*](https://developer.roblox.com/en-us/articles/Numbers) tickets)**
+Modifies a kit to have a limited number of uses.  
+Adds the ***Ticket*** property and the ***Exhausted*** event  
+
+**Note:** If a number with decimals is given as an argument, the decimals will be lost (i.e 9.178 becomes 9)
+
+### [*kit*](https://github.com/Realshadow62/Kits/wiki/Kit-API) Kit:restrict ([*Team*](https://developer.roblox.com/en-us/api-reference/class/Team) team)
+Restricts a kit to a single team. The player must be on the team specified to be able to claim the kit.  
+Adds the ***Team*** property
+
+### [*kit*](https://github.com/Realshadow62/Kits/wiki/Kit-API) Kit:uniform ([*int*](https://developer.roblox.com/en-us/articles/Numbers) shirtId, [*int*](https://developer.roblox.com/en-us/articles/Numbers) pantsId)
+Modifies a kit to give an outfit. It will modify the existing character's shirts/pants' template, or create a new instance if one is not present.  
+Adds the ***Uniform*** property
+
+## Events
+### **[*RBXScriptSignal*](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal) Exhausted ()**
+Fired when a kit modified with kit:limit is used up. 
+
