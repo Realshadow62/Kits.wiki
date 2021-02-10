@@ -1,3 +1,6 @@
-Getting Started:
-[Pog]()
-[Pogchamp]()
+**Home:**  
+[Home]()
+
+**API:**  
+[Kits]()
+[Kit]()
