@@ -1,6 +1,7 @@
 ## Properties
 ### [*int*](https://developer.roblox.com/en-us/articles/Numbers) Tickets  
-The amount of times the kit may be claimed before it is used up. Everytime the kit is claimed, this value drops down by 1. You can increase/decrease this amount by writing to it. Added by ***kit:limit***
+The amount of times the kit may be claimed before it is used up. Everytime the kit is claimed, this value drops down by 1. You can increase/decrease this amount by writing to it.  
+Added by ***kit:limit***
 
 ### [*team*](https://developer.roblox.com/en-us/api-reference/class/Team) Team
 The team the player must be on to claim this kit. Changing this to *nil* will unrestrict the kit.  
