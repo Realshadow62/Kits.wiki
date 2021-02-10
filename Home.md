@@ -11,8 +11,9 @@ local Kits = require(path.to.module)
 local part = script.Parent
 local cd = part.ClickDetector
 
-local kit = Kits.new("ExampleKit", {}, {}, 0, 1)
+local kit = Kits.new()
 kit:limit(1)--limit it so that only 1 person may claim this kit
+:outfit(4878264055, 4878267260)--since :limit() returns the kit is was called on, we can directly call functions on it
 
 cd.MouseClick:Connect(function(plr)
     kit:give(plr)
