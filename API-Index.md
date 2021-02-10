@@ -5,7 +5,7 @@
 Kit:give  
 Kit:attach  
 [Kit:uniform](https://github.com/Realshadow62/Kits/wiki/Kit-API#kit-kituniform-int-shirtid-int-pantsid)    
-Kit:equip  
+[Kit:equip](https://github.com/Realshadow62/Kits/wiki/Kit-API#kit-kitequip-table-equipment)  
 [Kit:limit](https://github.com/Realshadow62/Kits/wiki/Kit-API#kit-kitlimit-int-tickets)  
 [Kit:restrict](https://github.com/Realshadow62/Kits/wiki/Kit-API#kit-kitrestrict-team-team)    
 
