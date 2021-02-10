@@ -1,5 +1,5 @@
 ## **Home:**  
-*  [Home]()
+*  [Home](https://github.com/Realshadow62/Kits/wiki)
 
 ## **API:**  
 * [Kits](https://github.com/Realshadow62/Kits/wiki/Kits-API)  
