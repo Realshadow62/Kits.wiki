@@ -1,14 +1,17 @@
 ## Properties
 ### [*int*](https://developer.roblox.com/en-us/articles/Numbers) Tickets  
-The amount of times the kit may be claimed before it is used up. Everytime the kit is claimed, this value drops down by 1. You can increase/decrease this amount by writing to it
+The amount of times the kit may be claimed before it is used up. Everytime the kit is claimed, this value drops down by 1. You can increase/decrease this amount by writing to it. Added by ***kit:limit***
 
 ### [*team*](https://developer.roblox.com/en-us/api-reference/class/Team) Team
-The team the player must be on to claim this kit. Changing this to *nil* will unrestrict the kit.
+The team the player must be on to claim this kit. Changing this to *nil* will unrestrict the kit.  
+Added by ***kit:restrict***
 
 ### [*table*](https://developer.roblox.com/en-us/articles/Table) Uniform
-An array containing the shirt and pants' id that will be given to the player when the kit is claimed, where index 1 is the shirt id and index 2 is the pants id.
+An array containing the shirt and pants' id that will be given to the player when the kit is claimed, where index 1 is the shirt id and index 2 is the pants id.  
+Added by ***kit:uniform***
 
-
+### [*table*](https://developer.roblox.com/en-us/articles/Table) Equipment
+An array containing objects that will be cloned and parented to a player's backpack when the kit is claimed. Meant to be used for tools.
 
 ## Functions
 The following functions can be used on a kit to modify it's behaviour. All of these functions return the kit that the function was called on.
@@ -25,6 +28,10 @@ Adds the ***Team*** property
 ### [*kit*](https://github.com/Realshadow62/Kits/wiki/Kit-API) Kit:uniform ([*int*](https://developer.roblox.com/en-us/articles/Numbers) shirtId, [*int*](https://developer.roblox.com/en-us/articles/Numbers) pantsId)
 Modifies a kit to give an outfit. It will modify the existing character's shirts/pants' template, or create a new instance if one is not present.  
 Adds the ***Uniform*** property
+
+### [*kit*](https://github.com/Realshadow62/Kits/wiki/Kit-API) Kit:equip ([*table*](https://developer.roblox.com/en-us/articles/Table) equipment)
+When the kit is claimed, clones and parents instances inside the table to the player's backpack.  
+Adds the ***Equipment*** property
 
 ## Events
 ### **[*RBXScriptSignal*](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal) Exhausted ()**
