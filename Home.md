@@ -23,3 +23,5 @@ kit.Exhausted:Connect(function()
 end)
 ```
 
+For the full API, please visit https://github.com/Realshadow62/Kits/wiki/API-Index
+
