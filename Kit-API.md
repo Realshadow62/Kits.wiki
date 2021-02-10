@@ -23,8 +23,6 @@ Added by ***kit:attach***
 ### [*void*](https://developer.roblox.com/en-us/articles/Nil) kit:give ([*player*](https://developer.roblox.com/en-us/api-reference/class/Player) player)
 Gives a kit to a target player. Behaviour is dependent on what modifiers were called on the kit. Does nothing when called on an empty kit.
 
-## Modifiers
-The following are functions that can be used on a kit to modify it's behaviour. All of these functions return the kit that the function was called on.
 ### **[*kit*](https://github.com/Realshadow62/Kits/wiki/Kit-API) Kit:limit ([*int*](https://developer.roblox.com/en-us/articles/Numbers) tickets)**
 Modifies a kit to have a limited number of uses.  
 Adds the ***Ticket*** property and the ***Exhausted*** event  
