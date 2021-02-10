@@ -1,5 +1,5 @@
 ## Constructor
-Kits.new
+[Kits.new](https://github.com/Realshadow62/Kits/wiki/Kits-API#constructor)
 
 ## Functions
 Kit:give  
