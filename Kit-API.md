@@ -11,7 +11,12 @@ An array containing the shirt and pants' id that will be given to the player whe
 Added by ***kit:uniform***
 
 ### [*table*](https://developer.roblox.com/en-us/articles/Table) Equipment
-An array containing objects that will be cloned and parented to a player's backpack when the kit is claimed. Meant to be used for tools.
+An array containing objects that will be cloned and parented to a player's backpack when the kit is claimed. Meant to be used for tools.  
+Added by ***kit:equip***
+
+### [*table*](https://developer.roblox.com/en-us/articles/Table) Webbings
+An array containing objects that will be cloned, CFramed and welded to a player's character when the kit is claimed.  
+Added by ***kit:attach***
 
 ## Functions
 The following functions can be used on a kit to modify it's behaviour. All of these functions return the kit that the function was called on.
@@ -32,6 +37,12 @@ Adds the ***Uniform*** property
 ### [*kit*](https://github.com/Realshadow62/Kits/wiki/Kit-API) Kit:equip ([*table*](https://developer.roblox.com/en-us/articles/Table) equipment)
 When the kit is claimed, clones and parents instances inside the table to the player's backpack.  
 Adds the ***Equipment*** property
+
+### **[*kit*](https://github.com/Realshadow62/Kits/wiki/Kit-API) attach ([*table*](https://developer.roblox.com/en-us/articles/Table) webbings)**
+When the kit is claimed, attaches a model to the player's character. See [here]() for more details on configuring webbings.  
+Adds the ***Webbings*** property
+
+
 
 ## Events
 ### **[*RBXScriptSignal*](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal) Exhausted ()**
