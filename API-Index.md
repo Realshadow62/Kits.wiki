@@ -6,8 +6,8 @@ Kit:give
 Kit:attach  
 Kit:uniform  
 Kit:equip  
-Kit:limit  
-Kit:restrict  
+[Kit:limit](https://github.com/Realshadow62/Kits/wiki/Kit-API#kit-kitlimit-int-tickets)  
+[Kit:restrict](https://github.com/Realshadow62/Kits/wiki/Kit-API#kit-kitrestrict-team-team)    
 
 ## Events
 Kit.Exhausted
