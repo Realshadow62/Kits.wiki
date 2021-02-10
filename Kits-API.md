@@ -1,5 +1,5 @@
 ## Constructor
 
-*Kit* Kits.new()
+### *Kit* Kits.new()
 Return an empty Kit object.
 
