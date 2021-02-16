@@ -51,3 +51,9 @@ Adds the ***Webbings*** property
 ### **[*RBXScriptSignal*](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal) Exhausted ()**
 Fired when a kit modified with kit:limit is used up. 
 
+
+### Webbings
+Webbings are models that can be attached to a player's character. To create one, simply set a primary part in the model and name that part the body part that it should be attached to
+
+e.g. For a helmet, you would name the primary part "Head"
+
